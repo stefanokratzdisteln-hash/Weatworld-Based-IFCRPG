@@ -1,0 +1,5 @@
+{
+  "name": "V3: Westworld Simulation",
+  "description": "A Westworld-inspired social simulation engine. Manage host attributes, simulate narrative loops, and analyze cognitive divergence using the Gemini Neural Network.",
+  "requestFramePermissions": []
+}
